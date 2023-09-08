@@ -3,8 +3,8 @@ Help with Binding your HoyoLab account with Qingque.
 1. Open your Battle Chronicles page
 2. Open developer tools
 3. Open console tab, and put the following code:
-```
-
+```js
+document.cookie.split("; ").filter((e) => e.startsWith("lt") || e.startsWith("cookie_")).map((e) => e.split("=").join(": ")).join("\n")
 ```
 4. Save the output somewhere.
 
