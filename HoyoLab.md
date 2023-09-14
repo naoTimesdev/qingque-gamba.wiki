@@ -13,6 +13,11 @@ document.cookie.split("; ").filter((e) => e.startsWith("lt") || e.startsWith("co
 - ltoken: HoyoLab token (`hoyo_token`)
 - cookie_token: HoyoLab Cookie token (`hoyo_cookie`)
 
-The only important one right now is your HoyoLab ID, but if you want to use the claim feature you must provide your token and cookies.
+The important one are:
+- ltuid (`hoyo_id`), used on everything
+- ltoken (`hoyo_token`), used on /srdaily (or daily claim)
+- cookie_token (`hoyo_cookie`), used on redemption feature (Upcoming)
+
+When using `/srhoyobind` the rest of the option except hoyo_id are optional.
 
 **Please ensure that your battle chronicles profile is public.**
