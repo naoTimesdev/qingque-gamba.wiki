@@ -20,6 +20,6 @@ The important one are:
 - ltoken (`hoyo_token`), used on /srdaily (or daily claim)
 - cookie_token (`hoyo_cookie`), used on redemption feature (Upcoming)
 
-When using `/srhoyobind` the rest of the option except hoyo_id are optional.
+When using `/srhoyobind` all option are required except `hoyo_cookie`
 
 **Please ensure that your battle chronicles profile is public.**
