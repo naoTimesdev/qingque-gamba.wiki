@@ -8,6 +8,8 @@ document.cookie.split("; ").filter((e) => e.startsWith("lt") || e.startsWith("co
 ```
 4. Save the output somewhere.
 
+If you are unable to find `cookie_token`, you can open the [Redemption](https://hsr.hoyoverse.com/gift) page and login, after that use the same code as above to get the cookie_token.
+
 **Note**
 - ltuid: HoyoLab ID (`hoyo_id`)
 - ltoken: HoyoLab token (`hoyo_token`)
