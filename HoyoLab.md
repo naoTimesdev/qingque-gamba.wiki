@@ -1,5 +1,8 @@
 Help with Binding your HoyoLab account with Qingque.
 
+**Warning**<br/>
+We only support **v1** token for now, if you have **v2** token please re-login and try to acquire v1 token.
+
 1. Open your [Battle Chronicles](https://act.hoyolab.com/app/community-game-records-sea/index.html?bbs_auth_required=true&bbs_presentation_style=fullscreen&gid=6&utm_campaign=battlechronicle&utm_id=6&utm_medium=tools&utm_source=hoyolab&v=101&bbs_theme=dark&bbs_theme_device=1#/hsr) page
 2. Open developer tools
 3. Open console tab, and put the following code:
