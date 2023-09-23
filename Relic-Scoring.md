@@ -1,6 +1,9 @@
 Our relic scoring system use a modified version of https://github.com/Mar-7th/StarRailScore <br/>
 The calculation system are taken from: https://github.com/konnokai/DiscordStarRailBot/blob/master/DiscordStarRailBot/Interaction/HSR/HSRService.cs
 
+**Weights**: https://github.com/naoTimesdev/qingque-gamba/blob/master/qingque/assets/relic_scores.json <br/>
+And website to help me modify the weights: https://qingque-scoring.vercel.app/
+
 ---
 
 ### Rank
