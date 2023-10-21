@@ -53,4 +53,4 @@ Where:
 
 ### Max Score Calculation
 
-See here: https://github.com/noaione/qingque-scoring/blob/master/src/lib/scoring.ts
+See here: https://github.com/noaione/qingque-scoring/blob/master/src/utils/scoring.ts#L98
